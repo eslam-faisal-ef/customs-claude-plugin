@@ -1,0 +1,31 @@
+{
+  "name": "customs",
+  "description": "Official Claude plugins for the Customs Clearance marketplace (customssa.com).",
+  "owner": {
+    "name": "Customs Clearance"
+  },
+  "metadata": {
+    "description": "Official Claude plugins for the Customs Clearance marketplace (customssa.com).",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "customs-clearance",
+      "source": "./plugins/customs-clearance",
+      "description": "Connect Claude to your Customs Clearance account: create clearance orders, compare and accept provider offers, submit offers as a provider, read payments and wallet, chat and support.",
+      "version": "0.1.0",
+      "author": {
+        "name": "Customs Clearance"
+      },
+      "homepage": "https://customssa.com",
+      "keywords": [
+        "customs",
+        "clearance",
+        "saudi-arabia",
+        "logistics",
+        "mcp"
+      ],
+      "category": "productivity"
+    }
+  ]
+}
