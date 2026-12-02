@@ -17,5 +17,9 @@
     "mcp"
   ],
   "license": "MIT",
-  "displayName": "Customs Clearance"
+  "displayName": "Customs Clearance",
+  "privacyPolicyUrl": "https://customssa.com/en/privacy-policy",
+  "termsOfServiceUrl": "https://customssa.com/en/terms",
+  "supportUrl": "mailto:support@customssa.com",
+  "documentationUrl": "https://github.com/waffrah/customs-claude-plugin#readme"
 }
