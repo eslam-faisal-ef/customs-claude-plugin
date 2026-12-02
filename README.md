@@ -86,29 +86,6 @@ claude plugin install customs-clearance@customs
 
 في Claude Code يمكن أيضاً حذف الرموز المحلية من `/mcp` باختيار الخادم `customs-clearance` ومسح المصادقة، وإزالة الإضافة بـ `/plugin uninstall customs-clearance@customs`.
 
-### الاختبار على بيئة التطوير (للمطورين)
-
-الإضافة تشير إلى بيئة الإنتاج. لتجربة خادم التطوير أضف خادماً باسم مختلف على مستوى المشروع، في ملف `.mcp.json` بجذر مشروعك:
-
-```json
-{
-  "mcpServers": {
-    "customs-clearance-dev": {
-      "type": "http",
-      "url": "https://api-dev.customssa.com/mcp"
-    }
-  }
-}
-```
-
-أو من سطر الأوامر (نطاق محلي، لا يُشارك مع الفريق):
-
-```bash
-claude mcp add --transport http customs-clearance-dev https://api-dev.customssa.com/mcp --scope local
-```
-
-ملاحظة: Claude Code لا يستبدل خادم الإضافة لمجرد تطابق الاسم؛ يطابق خوادم الإضافات بالرابط. لذلك أوقف خادم الإنتاج من `/mcp` (أو عطّل الإضافة مؤقتاً بـ `/plugin`) أثناء الاختبار حتى لا تظهر الأدوات مرتين. ثم `/mcp` ← `customs-clearance-dev` ← **Authenticate** وسجّل الدخول بحساب تجريبي.
-
 ### الخصوصية والدعم
 
 - سياسة الخصوصية: [customssa.com/ar/privacy-policy](https://customssa.com/ar/privacy-policy)
@@ -198,29 +175,6 @@ Access tokens last 1 hour and refresh automatically for up to 60 days after last
 On the website: **Settings → Connected apps** ([customssa.com/en/dashboard/settings/connected-apps](https://customssa.com/en/dashboard/settings/connected-apps)) → **Revoke**. Claude loses access immediately. Changing your password or deleting your account revokes every connection.
 
 In Claude Code you can also drop the local tokens from `/mcp` by selecting the `customs-clearance` server and clearing its authentication, and remove the plugin with `/plugin uninstall customs-clearance@customs`.
-
-### Testing against dev (developers)
-
-The plugin points at production. To try the dev server, add a server with a **different name** at project level, in `.mcp.json` at your project root:
-
-```json
-{
-  "mcpServers": {
-    "customs-clearance-dev": {
-      "type": "http",
-      "url": "https://api-dev.customssa.com/mcp"
-    }
-  }
-}
-```
-
-Or from the shell (local scope, not shared with your team):
-
-```bash
-claude mcp add --transport http customs-clearance-dev https://api-dev.customssa.com/mcp --scope local
-```
-
-Note: Claude Code does not replace a plugin server just because a name matches; it matches plugin servers by URL. So disable the production server in `/mcp` (or disable the plugin in `/plugin`) while testing, so tools do not appear twice. Then `/mcp` → `customs-clearance-dev` → **Authenticate** and sign in with a test account.
 
 ### Privacy and support
 

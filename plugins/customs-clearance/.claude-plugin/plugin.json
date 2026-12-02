@@ -1,6 +1,6 @@
 {
   "name": "customs-clearance",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "description": "Connect Claude to your Customs Clearance account (customssa.com). Clients create clearance orders, compare and accept provider offers, and read payments; providers find orders, submit offers, complete jobs, and read wallet earnings. Payments are read-only; every change is confirmed first.",
   "author": {
     "name": "Customs Clearance",

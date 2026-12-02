@@ -6,14 +6,14 @@
   },
   "metadata": {
     "description": "Official Claude plugins for the Customs Clearance marketplace (customssa.com).",
-    "version": "0.2.1"
+    "version": "0.2.2"
   },
   "plugins": [
     {
       "name": "customs-clearance",
       "source": "./plugins/customs-clearance",
       "description": "Connect Claude to your Customs Clearance account: create clearance orders, compare and accept provider offers, submit offers as a provider, read payments and wallet, chat and support.",
-      "version": "0.2.1",
+      "version": "0.2.2",
       "author": {
         "name": "Customs Clearance"
       },
