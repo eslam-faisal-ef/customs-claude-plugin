@@ -244,3 +244,21 @@ Validate before publishing:
 ```bash
 claude plugin validate . && claude plugin validate plugins/customs-clearance --strict
 ```
+
+## What this plugin runs, sends and fetches / ماذا تشغّل الإضافة وماذا ترسل
+
+- **Runs:** nothing locally. No scripts, hooks or binaries. It contains only skills (Markdown) and one remote MCP server entry.
+- **Connects to:** `https://api-prod.customssa.com/mcp` only (operated by Customs Clearance). Sign-in uses OAuth 2.1 on customssa.com; the plugin never sees your password.
+- **Sends:** the tool arguments Claude chooses (for example an order id, a service and port for a new order, an offer id, a chat message you asked it to send).
+- **Receives:** your own account data returned by those tools (profile, orders, offers, payment records read-only, chats, tickets).
+- **Stores:** nothing in the plugin. Claude Code keeps the OAuth token in your system credential store. The server keeps a hashed token and an activity log (180 days). Revoke anytime: customssa.com → Settings → Connected apps.
+
+- **التشغيل:** لا شيء على جهازك. لا سكربتات ولا hooks ولا ملفات تنفيذية؛ الإضافة تحتوي على مهارات (Markdown) وخادم MCP بعيد واحد فقط.
+- **الاتصال:** فقط بـ `https://api-prod.customssa.com/mcp` التابع للتخليص الجمركي. تسجيل الدخول عبر OAuth 2.1 على customssa.com، ولا ترى الإضافة كلمة مرورك أبدًا.
+- **ما يُرسَل:** مدخلات الأدوات التي يختارها Claude (مثل رقم الطلب، الخدمة والمنفذ لطلب جديد، رقم العرض، رسالة طلبت إرسالها).
+- **ما يُستقبَل:** بيانات حسابك فقط التي تعيدها الأدوات (الملف الشخصي، الطلبات، العروض، سجلات المدفوعات للقراءة فقط، المحادثات، التذاكر).
+- **ما يُحفَظ:** لا شيء داخل الإضافة. يحفظ Claude Code رمز الدخول في مخزن بيانات الاعتماد في نظامك، ويحفظ الخادم رمزًا مُجزّأً وسجل نشاط لمدة 180 يومًا. يمكنك إلغاء الوصول في أي وقت: customssa.com ← الإعدادات ← التطبيقات المتصلة.
+
+## License
+
+MIT — see [LICENSE](LICENSE).
