@@ -16,10 +16,6 @@
     "logistics",
     "mcp"
   ],
-  "privacyPolicyUrl": "https://customssa.com/en/privacy-policy",
-  "termsOfServiceUrl": "https://customssa.com/en/terms",
   "license": "MIT",
-  "displayName": "Customs Clearance",
-  "documentationUrl": "https://github.com/waffrah/customs-claude-plugin#readme",
-  "supportUrl": "https://customssa.com/en"
+  "displayName": "Customs Clearance"
 }
