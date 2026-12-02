@@ -25,7 +25,7 @@
 1. أضف المتجر:
 
    ```text
-   /plugin marketplace add eslam-faisal-ef/customs-claude-plugin
+   /plugin marketplace add waffrah/customs-claude-plugin
    ```
 
    > المستودع خاص حالياً: يعمل هذا الأمر لمن لديه صلاحية الوصول إلى المستودع على GitHub فقط، وسيعمل للجميع بعد جعله عاماً.
@@ -43,7 +43,7 @@
 من سطر الأوامر يمكن أيضاً:
 
 ```bash
-claude plugin marketplace add eslam-faisal-ef/customs-claude-plugin
+claude plugin marketplace add waffrah/customs-claude-plugin
 ```
 
 ```bash
@@ -138,7 +138,7 @@ Connect Claude to your **Customs Clearance** account ([customssa.com](https://cu
 1. Add the marketplace:
 
    ```text
-   /plugin marketplace add eslam-faisal-ef/customs-claude-plugin
+   /plugin marketplace add waffrah/customs-claude-plugin
    ```
 
    > The repository is private for now: this command only works for people with access to the GitHub repo. It will work for everyone once the repo is made public.
@@ -156,7 +156,7 @@ Connect Claude to your **Customs Clearance** account ([customssa.com](https://cu
 From the shell:
 
 ```bash
-claude plugin marketplace add eslam-faisal-ef/customs-claude-plugin
+claude plugin marketplace add waffrah/customs-claude-plugin
 ```
 
 ```bash
